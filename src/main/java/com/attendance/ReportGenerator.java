@@ -2,7 +2,7 @@ package com.attendance;
 
 import java.util.List;
 
-// Creates a plain-text summary for the selected student.
+
 public class ReportGenerator {
     private AttendanceCalculator calculator;
 
