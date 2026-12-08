@@ -2,7 +2,7 @@ package com.attendance;
 
 import java.util.List;
 
-// Calculates the percentage of a student's recorded attendance marked Present.
+
 public class AttendanceCalculator {
     public double calculatePercentage(String studentId, List<Attendance> records) {
         int total = 0;
