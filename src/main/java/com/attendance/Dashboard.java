@@ -9,7 +9,7 @@ import javafx.scene.control.*;
 import javafx.scene.layout.*;
 import javafx.stage.Stage;
 
-// JavaFX screen: the user works with the system through this class.
+
 public class Dashboard extends Application {
     private StudentManager studentManager;
     private AttendanceManager attendanceManager;
