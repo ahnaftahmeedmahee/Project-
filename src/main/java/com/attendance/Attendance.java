@@ -1,6 +1,6 @@
 package com.attendance;
 
-// Data class: stores one attendance record.
+
 public class Attendance {
     private String studentId;
     private String date;
