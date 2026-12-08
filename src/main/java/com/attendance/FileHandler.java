@@ -4,7 +4,7 @@ import java.io.*;
 import java.util.ArrayList;
 import java.util.List;
 
-// Reads and writes the two text files used by the application.
+
 public class FileHandler {
     private static final String STUDENT_FILE = "students.txt";
     private static final String ATTENDANCE_FILE = "attendance.txt";
