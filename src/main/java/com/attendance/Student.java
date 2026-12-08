@@ -1,6 +1,6 @@
 package com.attendance;
 
-// Data class: stores one student's basic information.
+
 public class Student {
     private String id;
     private String name;
