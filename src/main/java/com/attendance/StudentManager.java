@@ -4,7 +4,7 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
-// Adds, finds and stores students.
+
 public class StudentManager {
     private List<Student> students;
     private FileHandler fileHandler;
