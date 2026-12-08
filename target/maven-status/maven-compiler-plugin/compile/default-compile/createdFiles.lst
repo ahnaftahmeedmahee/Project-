@@ -1,0 +1,10 @@
+com\attendance\StudentManager.class
+com\attendance\InputValidator.class
+com\attendance\Attendance.class
+com\attendance\Student.class
+com\attendance\Dashboard.class
+com\attendance\Main.class
+com\attendance\AttendanceManager.class
+com\attendance\FileHandler.class
+com\attendance\ReportGenerator.class
+com\attendance\AttendanceCalculator.class
